@@ -1,6 +1,6 @@
 module github.com/nathanmartins/mentat
 
-go 1.26.0
+go 1.27.5
 
 require (
 	github.com/digineo/go-ping v1.3.0
